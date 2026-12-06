@@ -1,0 +1,66 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background-color: #050914;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: 12px;
+  background: radial-gradient(ellipse at 50% 40%, #0d2853, #050914 70%);
+}
+
+.promotion {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 520px);
+  width: min(100%, 520px, max(340px, calc((100svh - 96px) * 0.75)));
+}
+
+.poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 0 0 1px #4a85ce55, 0 16px 55px #0009;
+}
+
+.claim {
+  display: grid;
+  place-items: center;
+  min-height: 56px;
+  padding: 12px 20px;
+  border: 1px solid #a5f7ff;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #a5f7ff, #19b9f4);
+  box-shadow: 0 0 26px #0ba6f35c;
+  color: #051329;
+  font-size: clamp(19px, 4vw, 25px);
+  font-weight: 850;
+  letter-spacing: 0.055em;
+  text-align: center;
+  text-decoration: none;
+}
+
+.claim:hover {
+  background: linear-gradient(180deg, #d2fbff, #43cfff);
+}
+
+.claim:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  .promotion {
+    width: min(100%, max(310px, calc((100svh - 96px) * 0.75)));
+  }
+}
